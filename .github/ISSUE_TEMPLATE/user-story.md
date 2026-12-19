@@ -7,9 +7,9 @@ assignees: ''
 
 ---
 
-**As a** [some role]
-**I need** [some function]
-**So that** [have some benefit]
+**As a** [some role] 
+**I need** [some function] 
+**So that** [have some benefit] 
 
 ### Details and Assumptions
 * [Document what you know]
